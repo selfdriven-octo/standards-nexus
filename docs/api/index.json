@@ -1,0 +1,121 @@
+{
+  "name": "standards.nexus",
+  "tagline": "A Nexus for Intelligent Standards",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "description": "Read-only JSON index of open data sources about standards. Static files; no key, no rate limit beyond GitHub Pages.",
+  "editions": [
+    {
+      "id": "international",
+      "name": "International",
+      "count": 91,
+      "page": "https://standards.nexus/international/",
+      "sources": "https://standards.nexus/api/international/sources.json",
+      "apis": "https://standards.nexus/api/international/apis.json",
+      "standards": "https://standards.nexus/api/international/standards.json",
+      "bodies": [
+        {
+          "id": "iso",
+          "name": "ISO",
+          "url": "https://standards.nexus/api/international/bodies/iso.json"
+        },
+        {
+          "id": "iec",
+          "name": "IEC",
+          "url": "https://standards.nexus/api/international/bodies/iec.json"
+        },
+        {
+          "id": "igo",
+          "name": "ITU, UN and other intergovernmental bodies",
+          "url": "https://standards.nexus/api/international/bodies/igo.json"
+        },
+        {
+          "id": "ietf",
+          "name": "IETF, RFC Editor and IANA",
+          "url": "https://standards.nexus/api/international/bodies/ietf.json"
+        },
+        {
+          "id": "w3c",
+          "name": "W3C and the web platform",
+          "url": "https://standards.nexus/api/international/bodies/w3c.json"
+        },
+        {
+          "id": "consortia",
+          "name": "Consortia and industry bodies",
+          "url": "https://standards.nexus/api/international/bodies/consortia.json"
+        },
+        {
+          "id": "europe",
+          "name": "European bodies",
+          "url": "https://standards.nexus/api/international/bodies/europe.json"
+        },
+        {
+          "id": "national",
+          "name": "National bodies with cross-border reach",
+          "url": "https://standards.nexus/api/international/bodies/national.json"
+        },
+        {
+          "id": "cross",
+          "name": "Cross-body and community sources",
+          "url": "https://standards.nexus/api/international/bodies/cross.json"
+        }
+      ],
+      "domains": [
+        {
+          "id": "catalogues",
+          "name": "Catalogues & metadata",
+          "url": "https://standards.nexus/api/international/domains/catalogues.json"
+        },
+        {
+          "id": "pipeline",
+          "name": "Committees & pipeline",
+          "url": "https://standards.nexus/api/international/domains/pipeline.json"
+        },
+        {
+          "id": "text",
+          "name": "Free text & access",
+          "url": "https://standards.nexus/api/international/domains/text.json"
+        },
+        {
+          "id": "codes",
+          "name": "Codes & registries",
+          "url": "https://standards.nexus/api/international/domains/codes.json"
+        },
+        {
+          "id": "models",
+          "name": "Schemas & models",
+          "url": "https://standards.nexus/api/international/domains/models.json"
+        },
+        {
+          "id": "use",
+          "name": "Conformance & law",
+          "url": "https://standards.nexus/api/international/domains/use.json"
+        }
+      ]
+    }
+  ],
+  "record_fields": {
+    "id": "stable slug",
+    "name": "source name",
+    "custodian": "publisher responsible for the source",
+    "jurisdiction": "international|europe|us: where the custodian's remit lies",
+    "located_in": "always null in this edition; kept so records match government.nexus and housing.nexus",
+    "domain": "one of the six domain ids",
+    "url": "publisher's own address",
+    "access": "API|Download|Repository|Search|Documents",
+    "standards": "interface standards the source itself uses, e.g. REST, SPARQL, rsync",
+    "key_required": "true if a key or registration is needed, false if not, null where the publisher does not say",
+    "checked": "ISO date the address was last confirmed against the publisher, null if unconfirmed",
+    "description": "one or two sentence summary",
+    "body": "iso|iec|igo|ietf|w3c|consortia|europe|national|cross",
+    "about": "standards the source carries or implements, e.g. ISO 3166; may be empty",
+    "updates": "how often the publisher updates it, in words",
+    "cadence": "monthly-or-faster|quarterly|twice-yearly|annual|irregular",
+    "covers": "what the source spans",
+    "formats": "file formats or interface",
+    "licence": "licence as the publisher states it, or a pointer to its terms",
+    "terms": "open|free|restricted: open licence or public domain; free of charge with rights reserved; view-only or paid",
+    "status": "null if current and usable, else stale|ended|not-open",
+    "note": "a caveat worth knowing, or null"
+  }
+}

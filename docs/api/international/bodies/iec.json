@@ -1,0 +1,180 @@
+{
+  "name": "standards.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "body": {
+    "id": "iec",
+    "name": "IEC",
+    "includes": "IEC and its conformity assessment systems."
+  },
+  "count": 6,
+  "sources": [
+    {
+      "id": "iec-webstore",
+      "name": "IEC Webstore catalogue",
+      "custodian": "IEC",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://webstore.iec.ch/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Search every IEC publication by reference, title or committee. It is a shop front: the catalogue cannot be downloaded and the publications are sold.",
+      "body": "iec",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "All IEC publications",
+      "formats": "Web search",
+      "licence": "IEC copyright",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "This search found no open dataset of IEC publication metadata from IEC itself. Relaton lists IEC among the bodies it can describe."
+    },
+    {
+      "id": "iec-tc-dashboards",
+      "name": "IEC technical committee dashboards",
+      "custodian": "IEC",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "pipeline",
+      "url": "https://www.iec.ch/technical-committees-and-subcommittees",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "A public page for each IEC committee and subcommittee with its scope, structure, projects, publications, documents, votes and meetings.",
+      "body": "iec",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "IEC technical committees and subcommittees",
+      "formats": "Web pages",
+      "licence": "IEC copyright",
+      "terms": "free",
+      "status": null,
+      "note": "Working documents need a member login. The site refused automated reading, so this address was not confirmed."
+    },
+    {
+      "id": "electropedia",
+      "name": "Electropedia",
+      "custodian": "IEC",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.electropedia.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The International Electrotechnical Vocabulary online: more than 22,000 terms with definitions in English and French and equivalents in other languages.",
+      "body": "iec",
+      "about": [
+        "IEC 60050"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "All IEV subject areas",
+      "formats": "Web application",
+      "licence": "IEC copyright",
+      "terms": "free",
+      "status": null,
+      "note": "Free to consult. This search did not confirm a public bulk download."
+    },
+    {
+      "id": "iec-cdd",
+      "name": "IEC Common Data Dictionary",
+      "custodian": "IEC",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://cdd.iec.ch/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A shared dictionary of classes and properties for industrial and technical products, each with an unambiguous identifier, definition, unit and data type.",
+      "body": "iec",
+      "about": [
+        "IEC 61360",
+        "IEC 62656-1"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Product ontologies across IEC and ISO technical domains",
+      "formats": "Web application; IEC 62656-1 export",
+      "licence": "IEC CDD licence agreement",
+      "terms": "free",
+      "status": null,
+      "note": "The licence allows the classes and properties to be used in business and engineering applications."
+    },
+    {
+      "id": "iec-62474",
+      "name": "IEC 62474 database",
+      "custodian": "IEC",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://std.iec.ch/iec62474",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The substances, substance groups and material classes that must appear in material declarations for electrical and electronic products, with the exchange format for that data.",
+      "body": "iec",
+      "about": [
+        "IEC 62474"
+      ],
+      "updates": "Periodic",
+      "cadence": "irregular",
+      "covers": "Declarable substances and material classes",
+      "formats": "Web database",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Maintained by IEC TC 111."
+    },
+    {
+      "id": "iecex-certificates",
+      "name": "IECEx certificates online",
+      "custodian": "IECEx",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://www.iecex-certs.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The live register of certificates issued under the IEC's scheme for equipment used in explosive atmospheres.",
+      "body": "iec",
+      "about": [
+        "IEC 60079"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "IECEx certificates and reports",
+      "formats": "Web application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description was not confirmed against it."
+    }
+  ]
+}

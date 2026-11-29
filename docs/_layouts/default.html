@@ -1,0 +1,46 @@
+---
+layout: null
+---
+
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+	<meta charset="UTF-8" />
+	<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title | default: "standards.nexus" }}</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="color-scheme" content="light dark" />
+	<meta name="description" content="{{ page.description | default: site.description }}" />
+	{% if page.redirect %}
+	<meta http-equiv="refresh" content="0; url={{ page.redirect }}" />
+	<link rel="canonical" href="{{ site.url }}{{ page.redirect }}" />
+	{% else %}
+	<link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+	{% endif %}
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="{{ site.title }}" />
+	<meta property="og:title" content="{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}" />
+	<meta property="og:description" content="{{ page.description | default: site.description }}" />
+	<meta property="og:image" content="{{ site.url }}/images/standards.nexus.cover-1.0.0.png" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<link rel="shortcut icon" href="/images/standards.nexus.icon-1.0.0.png">
+	<link rel="apple-touch-icon" href="/images/standards.nexus.icon.touch-1.0.0.png" />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800&family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+	<link rel="alternate" type="application/json" title="standards.nexus API index" href="/api/index.json" />
+	<link rel="describedby" type="application/json" href="/.well-known/agent.json" />
+	<link rel="stylesheet" href="/css/standards.nexus.style-1.0.0.css" />
+</head>
+
+<body>
+
+{{ content }}
+
+	<script src="/js/standards.nexus.app-1.0.0.js"></script>
+
+</body>
+
+</html>

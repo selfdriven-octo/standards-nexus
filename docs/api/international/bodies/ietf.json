@@ -1,0 +1,217 @@
+{
+  "name": "standards.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "body": {
+    "id": "ietf",
+    "name": "IETF, RFC Editor and IANA",
+    "includes": "The IETF, the RFC Editor and IANA."
+  },
+  "count": 7,
+  "sources": [
+    {
+      "id": "ietf-rfc-index",
+      "name": "RFC Index",
+      "custodian": "RFC Editor",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://www.rfc-editor.org/rfc-index.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The full list of RFCs with status, authors, dates and streams, and the links between RFCs that update or obsolete one another.",
+      "body": "ietf",
+      "about": [
+        "RFC series"
+      ],
+      "updates": "As each RFC is published",
+      "cadence": "monthly-or-faster",
+      "covers": "Every RFC",
+      "formats": "XML with XSD, TXT, HTML",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "RSS and Atom feeds announce new RFCs."
+    },
+    {
+      "id": "ietf-bibxml",
+      "name": "IETF bibliographic database",
+      "custodian": "IETF",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://bib.ietf.org/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "Relaton",
+        "BibXML"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "About 250,000 citation records for RFCs, Internet-Drafts and documents from W3C, 3GPP, IEEE, IANA and NIST, searchable by identifier or by JSON query.",
+      "body": "ietf",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "RFCs, Internet-Drafts and five other bodies' documents",
+      "formats": "JSON API, BibXML",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ietf-datatracker",
+      "name": "IETF Datatracker API",
+      "custodian": "IETF",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "pipeline",
+      "url": "https://datatracker.ietf.org/api/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A read-only API over the IETF's working database: Internet-Drafts, RFCs, working groups, ballots, reviews, meetings and people.",
+      "body": "ietf",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "IETF documents, groups and meetings",
+      "formats": "JSON, XML",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Internet-Drafts can also be mirrored by rsync."
+    },
+    {
+      "id": "ietf-rfc-repository",
+      "name": "RFC repository",
+      "custodian": "RFC Editor",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "text",
+      "url": "https://www.rfc-editor.org/retrieve/bulk/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "rsync"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every RFC in full, kept in sync by rsync or taken as TAR and ZIP archives. Recent RFCs also come as XML, and there is a JSON-only rsync module.",
+      "body": "ietf",
+      "about": [
+        "RFC series"
+      ],
+      "updates": "As each RFC is published",
+      "cadence": "monthly-or-faster",
+      "covers": "Every RFC, full text",
+      "formats": "TXT, HTML, PDF, XML, JSON",
+      "licence": "IETF Trust Legal Provisions",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iana-protocol-registries",
+      "name": "IANA protocol registries",
+      "custodian": "IANA",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iana.org/protocols",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "rsync"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The authoritative lists of codes and numbers that Internet protocols depend on, from port numbers and media types to algorithm identifiers.",
+      "body": "ietf",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Every IETF protocol parameter registry",
+      "formats": "HTML, XML, CSV, TXT",
+      "licence": "CC0 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "IANA and the IETF Trust dedicated the registries to the public domain in November 2021."
+    },
+    {
+      "id": "iana-language-subtags",
+      "name": "IANA Language Subtag Registry",
+      "custodian": "IANA",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iana.org/assignments/language-subtags-tags-extensions/language-subtags-tags-extensions.xhtml",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The registry behind language tags such as en-AU: every valid language, script, region and variant subtag, drawing on ISO 639, ISO 15924 and ISO 3166.",
+      "body": "ietf",
+      "about": [
+        "RFC 5646",
+        "ISO 639",
+        "ISO 15924",
+        "ISO 3166"
+      ],
+      "updates": "When subtags are registered",
+      "cadence": "irregular",
+      "covers": "All registered language subtags",
+      "formats": "Text file",
+      "licence": "CC0 1.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iana-tz",
+      "name": "IANA Time Zone Database",
+      "custodian": "IANA",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iana.org/time-zones",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The rules for local time around the world and through history, used by most operating systems. Release 2026f came out on 27 October 2026.",
+      "body": "ietf",
+      "about": [],
+      "updates": "Several times a year",
+      "cadence": "irregular",
+      "covers": "Time zones and daylight-saving rules worldwide",
+      "formats": "Source text files",
+      "licence": "Public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "name": "standards.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "body": {
+    "id": "national",
+    "name": "National bodies with cross-border reach",
+    "includes": "In this edition, NIST and ANSI. Other national bodies wait for their own editions."
+  },
+  "count": 7,
+  "sources": [
+    {
+      "id": "nist-tech-pubs-metadata",
+      "name": "NIST Technical Series Publications metadata",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://pages.nist.gov/NIST-Tech-Pubs/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Metadata for NIST's technical series, including FIPS and Special Publications, released as XML on GitHub. Every publication has a DOI.",
+      "body": "national",
+      "about": [],
+      "updates": "Per release",
+      "cadence": "irregular",
+      "covers": "NIST technical series publications",
+      "formats": "XML",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "NIST says the metadata will move from Crossref XML to MARC21 XML and MODS."
+    },
+    {
+      "id": "nist-csrc-publications",
+      "name": "NIST CSRC publications",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "text",
+      "url": "https://csrc.nist.gov/publications",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The FIPS, SP 800 and SP 1800 series, internal reports and white papers on security and privacy, with one spreadsheet listing every current draft and final publication.",
+      "body": "national",
+      "about": [
+        "FIPS",
+        "NIST SP 800"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "NIST security and privacy publications",
+      "formats": "PDF, XLSX, JSON and RSS feeds",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "JSON and RSS feeds list the drafts open for comment."
+    },
+    {
+      "id": "ansi-ibr",
+      "name": "ANSI Incorporated by Reference Portal",
+      "custodian": "ANSI",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "text",
+      "url": "https://ibr.ansi.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-29",
+      "description": "Free on-screen reading of standards that US federal regulations incorporate by reference, from ISO, IEC and more than two dozen other developers.",
+      "body": "national",
+      "about": [],
+      "updates": "As regulations change",
+      "cadence": "irregular",
+      "covers": "Standards cited in the US Code of Federal Regulations, from participating developers",
+      "formats": "Read-only PDF",
+      "licence": "Read-only; no print, copy or download",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Shows the edition a regulation cites, which may not be the latest. Not every incorporated standard is included."
+    },
+    {
+      "id": "nist-oscal-content",
+      "name": "NIST OSCAL content",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://github.com/usnistgov/oscal-content",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "OSCAL"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "NIST frameworks as structured data: the SP 800-53 Rev. 5 control catalogue and baselines, CSF 2.0, AI RMF 1.0, SP 800-171 and SP 800-218.",
+      "body": "national",
+      "about": [
+        "NIST SP 800-53",
+        "NIST CSF 2.0",
+        "NIST AI RMF 1.0"
+      ],
+      "updates": "Per publication update",
+      "cadence": "irregular",
+      "covers": "NIST control catalogues and frameworks",
+      "formats": "JSON, XML, YAML",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nist-cprt",
+      "name": "NIST Cybersecurity and Privacy Reference Tool",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://csrc.nist.gov/projects/cprt",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Reference data from NIST's cybersecurity and privacy standards, guidelines and frameworks in one place, to browse or download.",
+      "body": "national",
+      "about": [],
+      "updates": "Per publication update",
+      "cadence": "irregular",
+      "covers": "NIST cybersecurity and privacy reference datasets",
+      "formats": "JSON, XLSX",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nist-sibr",
+      "name": "Standards Incorporated by Reference database",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://sibr.nist.gov/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Which standards US federal regulations incorporate: 20,562 records covering 8,719 standards when checked, each with the agency and the CFR citation.",
+      "body": "national",
+      "about": [],
+      "updates": "Weekly alerts for new records",
+      "cadence": "monthly-or-faster",
+      "covers": "Standards cited in the US Code of Federal Regulations",
+      "formats": "CSV export",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nist-cmvp",
+      "name": "CMVP validated modules",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Search the cryptographic modules validated against FIPS 140-1, 140-2 and 140-3, with certificate details and security policies.",
+      "body": "national",
+      "about": [
+        "FIPS 140-3",
+        "ISO/IEC 19790"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Validated cryptographic modules",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "name": "standards.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "body": {
+    "id": "consortia",
+    "name": "Consortia and industry bodies",
+    "includes": "Ecma, OASIS, OGC, IEEE, 3GPP, Unicode, HL7, buildingSMART, GS1, GLEIF and others."
+  },
+  "count": 20,
+  "sources": [
+    {
+      "id": "ieee-myproject",
+      "name": "IEEE SA myProject public view",
+      "custodian": "IEEE Standards Association",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "pipeline",
+      "url": "https://development.standards.ieee.org/myproject-web/public/view.html",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The public face of IEEE's standards development system, listing approved project requests and the working groups behind them.",
+      "body": "consortia",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "IEEE standards projects",
+      "formats": "Web application",
+      "licence": "IEEE copyright",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description was not confirmed against it."
+    },
+    {
+      "id": "tc39-proposals",
+      "name": "TC39 proposals",
+      "custodian": "Ecma International TC39",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "pipeline",
+      "url": "https://github.com/tc39/proposals",
+      "access": [
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every proposed change to ECMAScript, tracked in the open by stage. When checked it listed 12 proposals at stage 3 and 29 at stage 2.",
+      "body": "consortia",
+      "about": [
+        "ECMA-262"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "ECMAScript proposals from stage 0 to finished",
+      "formats": "Markdown on GitHub",
+      "licence": "See repository",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ecma-standards",
+      "name": "Ecma standards",
+      "custodian": "Ecma International",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "text",
+      "url": "https://ecma-international.org/publications-and-standards/standards/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Several hundred standards from ECMA-6 to ECMA-434, including ECMAScript, JSON and Office Open XML, listed by number, category and last change.",
+      "body": "consortia",
+      "about": [],
+      "updates": "Per approval",
+      "cadence": "irregular",
+      "covers": "All Ecma standards",
+      "formats": "PDF, HTML",
+      "licence": "Ecma copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "oasis-standards",
+      "name": "OASIS standards archive",
+      "custodian": "OASIS Open",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "text",
+      "url": "https://www.oasis-open.org/standards/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "OASIS Standards and Committee Specifications with ballot history and direct links to every document, from UBL and AMQP to CSAF and TOSCA.",
+      "body": "consortia",
+      "about": [],
+      "updates": "Per approval",
+      "cadence": "irregular",
+      "covers": "OASIS standards and committee specifications",
+      "formats": "HTML, PDF, DOCX, ZIP",
+      "licence": "OASIS IPR Policy",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ogc-standards",
+      "name": "OGC Standards",
+      "custodian": "Open Geospatial Consortium",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "text",
+      "url": "https://www.ogc.org/standards/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "More than 80 royalty-free geospatial standards, from OGC APIs and web services to data models and containers.",
+      "body": "consortia",
+      "about": [],
+      "updates": "Per approval",
+      "cadence": "irregular",
+      "covers": "All OGC standards",
+      "formats": "HTML, PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "3gpp-specifications",
+      "name": "3GPP specifications",
+      "custodian": "3GPP",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "text",
+      "url": "https://www.3gpp.org/specifications-technologies/specifications-by-series",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "All 3GPP technical specifications and reports by series and release on an open file server, with latest, draft and archived versions.",
+      "body": "consortia",
+      "about": [],
+      "updates": "After each plenary",
+      "cadence": "quarterly",
+      "covers": "Series 21 to 38 and the GSM series",
+      "formats": "Word documents in ZIP",
+      "licence": "3GPP copyright",
+      "terms": "free",
+      "status": null,
+      "note": "Once a release is frozen, the partner bodies, ETSI among them, republish the specifications as their own standards."
+    },
+    {
+      "id": "ieee-get",
+      "name": "IEEE GET Program",
+      "custodian": "IEEE Standards Association",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "text",
+      "url": "https://standards.ieee.org/products-programs/ieee-get-program/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-29",
+      "description": "Sponsored public access to selected IEEE standards: IEEE 802 networking, design automation, AI ethics and governance, and several safety and environmental series.",
+      "body": "consortia",
+      "about": [
+        "IEEE 802"
+      ],
+      "updates": "Per sponsorship",
+      "cadence": "irregular",
+      "covers": "Six sponsored collections",
+      "formats": "PDF through IEEE Xplore",
+      "licence": "IEEE copyright; terms accepted before each download",
+      "terms": "free",
+      "status": null,
+      "note": "IEEE states that these standards are not in the public domain."
+    },
+    {
+      "id": "unicode-ucd",
+      "name": "Unicode Character Database",
+      "custodian": "Unicode Consortium",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.unicode.org/ucd/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The properties of every encoded character, from names and categories to scripts and casing, as plain data files. Kept in step with ISO/IEC 10646.",
+      "body": "consortia",
+      "about": [
+        "ISO/IEC 10646"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Every Unicode character",
+      "formats": "Text files, XML",
+      "licence": "Unicode License v3",
+      "terms": "open",
+      "status": null,
+      "note": "The page redirected and would not open to the reader used, so the details rest on other Unicode pages."
+    },
+    {
+      "id": "unicode-cldr",
+      "name": "Unicode CLDR",
+      "custodian": "Unicode Consortium",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://cldr.unicode.org/index/downloads",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Locale data for software: names of languages, territories and currencies, date and number formats and more. CLDR 49 is dated 22 October 2026.",
+      "body": "consortia",
+      "about": [
+        "UTS #35",
+        "ISO 3166",
+        "ISO 4217",
+        "ISO 639",
+        "ISO 15924"
+      ],
+      "updates": "About twice a year",
+      "cadence": "twice-yearly",
+      "covers": "Locale data for hundreds of locales",
+      "formats": "LDML XML, JSON",
+      "licence": "Unicode License v3",
+      "terms": "open",
+      "status": null,
+      "note": "Carries ISO 3166, ISO 4217, ISO 639 and ISO 15924 codes with translated names."
+    },
+    {
+      "id": "ieee-ra",
+      "name": "IEEE Registration Authority public listings",
+      "custodian": "IEEE Standards Association",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://standards.ieee.org/products-programs/regauth/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Assignments of MAC address blocks (MA-L, MA-M, MA-S), company IDs, EtherTypes and manufacturer IDs to organisations.",
+      "body": "consortia",
+      "about": [
+        "IEEE 802"
+      ],
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Eight public registries",
+      "formats": "CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "spdx-license-list",
+      "name": "SPDX License List",
+      "custodian": "SPDX (Linux Foundation)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://spdx.org/licenses/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Short identifiers, names and texts for the licences used in open software, data and hardware. Version 3.29.0 is dated 16 September 2026.",
+      "body": "consortia",
+      "about": [
+        "ISO/IEC 5962"
+      ],
+      "updates": "Several times a year",
+      "cadence": "quarterly",
+      "covers": "Licences and exceptions",
+      "formats": "JSON, JSON-LD, RDF, HTML, text",
+      "licence": "See repository licence",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "epsg",
+      "name": "EPSG Geodetic Parameter Dataset",
+      "custodian": "IOGP",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://epsg.org/home.html",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "Definitions of coordinate reference systems and the transformations between them, maintained by IOGP's geodesy subcommittee.",
+      "body": "consortia",
+      "about": [
+        "ISO 19111"
+      ],
+      "updates": "Several times a year",
+      "cadence": "irregular",
+      "covers": "Coordinate reference systems and transformations, global to local",
+      "formats": "REST API, database downloads",
+      "licence": "EPSG terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is needed to use the web pages."
+    },
+    {
+      "id": "gs1-gpc",
+      "name": "GS1 Global Product Classification browser",
+      "custodian": "GS1",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://gpc-browser.gs1.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Browse and search the GPC hierarchy that sorts products into segments, families, classes and bricks, by language and publication.",
+      "body": "consortia",
+      "about": [
+        "GS1 GPC"
+      ],
+      "updates": "Per publication",
+      "cadence": "irregular",
+      "covers": "All GPC segments",
+      "formats": "Web application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so its download options were not confirmed."
+    },
+    {
+      "id": "ucum",
+      "name": "Unified Code for Units of Measure",
+      "custodian": "Regenstrief Institute",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://ucum.org/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A code system for units of measure in science, engineering and business, with its specification and source XML on GitHub.",
+      "body": "consortia",
+      "about": [
+        "UCUM"
+      ],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "Units of measure and prefixes",
+      "formats": "XML, HTML",
+      "licence": "UCUM licence",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "gleif-lei",
+      "name": "GLEIF LEI data",
+      "custodian": "GLEIF",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.gleif.org/en/lei-data/gleif-golden-copy/download-the-golden-copy",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every Legal Entity Identifier with its reference data and parent relationships, as bulk files produced three times a day and a search API.",
+      "body": "consortia",
+      "about": [
+        "ISO 17442"
+      ],
+      "updates": "Three times a day",
+      "cadence": "monthly-or-faster",
+      "covers": "All LEIs, relationship records and reporting exceptions",
+      "formats": "LEI-CDF files, RDF, API",
+      "licence": "CC0 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "The API also maps LEIs to BIC and ISIN codes."
+    },
+    {
+      "id": "hl7-fhir",
+      "name": "HL7 FHIR definitions",
+      "custodian": "HL7 International",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://hl7.org/fhir/downloads.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The full FHIR specification as data: resource definitions, value sets, validation schemas, an OWL ontology and npm packages. Release 5 is current.",
+      "body": "consortia",
+      "about": [
+        "HL7 FHIR"
+      ],
+      "updates": "Per release",
+      "cadence": "irregular",
+      "covers": "FHIR R5 and earlier releases",
+      "formats": "JSON, XML, Turtle, ShEx, npm",
+      "licence": "CC0 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "CC0 does not cover third-party terminologies the specification refers to, such as SNOMED CT."
+    },
+    {
+      "id": "buildingsmart-ifc",
+      "name": "IFC schema specifications",
+      "custodian": "buildingSMART International",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://technical.buildingsmart.org/standards/ifc/ifc-schema-specifications/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every version of the IFC schema for building and infrastructure data. IFC 4.3 is ISO 16739-1:2024.",
+      "body": "consortia",
+      "about": [
+        "ISO 16739-1"
+      ],
+      "updates": "Per version",
+      "cadence": "irregular",
+      "covers": "IFC 2.0 to the IFC 5 development version",
+      "formats": "EXPRESS, XSD, OWL, HTML",
+      "licence": "CC BY-ND 4.0",
+      "terms": "free",
+      "status": null,
+      "note": "Free to use and share, but the no-derivatives term stops it counting as open here."
+    },
+    {
+      "id": "buildingsmart-bsdd",
+      "name": "buildingSMART Data Dictionary",
+      "custodian": "buildingSMART International",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A free service of linked data dictionaries for the built environment: classes, properties and classification systems from many publishers, including IFC 4.3.",
+      "body": "consortia",
+      "about": [
+        "ISO 23386",
+        "ISO 12006-3"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Public dictionaries from independent publishers",
+      "formats": "API",
+      "licence": "Set by each dictionary's publisher",
+      "terms": "free",
+      "status": null,
+      "note": "Private dictionaries are a paid feature."
+    },
+    {
+      "id": "ogc-schemas",
+      "name": "OGC schema repository and definitions",
+      "custodian": "Open Geospatial Consortium",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://schemas.opengis.net/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The XML schemas behind OGC standards, with a feed of updates, alongside the RAINBOW registry of identifiers, vocabularies and ontologies.",
+      "body": "consortia",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Schemas and definitions for OGC standards",
+      "formats": "XSD, RDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "gs1-web-vocabulary",
+      "name": "GS1 Web Vocabulary",
+      "custodian": "GS1",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://ref.gs1.org/voc/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "GS1 product terms published as linked data that extends schema.org, covering product details for clothing, footwear and food. Version 1.19 when checked.",
+      "body": "consortia",
+      "about": [],
+      "updates": "Per version",
+      "cadence": "irregular",
+      "covers": "GS1 product properties and link types",
+      "formats": "JSON-LD, Turtle",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    }
+  ]
+}

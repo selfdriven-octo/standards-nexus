@@ -1,0 +1,16 @@
+title: "standards.nexus"
+description: "A Nexus for Intelligent Standards. A register of the open data that already exists about standards, starting with ISO, IEC, ITU, the IETF, W3C and the bodies around them."
+baseurl: ""
+url: "https://standards.nexus"
+defaults:
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: default
+include:
+  - .well-known
+  - llms.txt
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

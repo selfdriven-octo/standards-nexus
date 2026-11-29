@@ -1,0 +1,245 @@
+{
+  "name": "standards.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "body": {
+    "id": "cross",
+    "name": "Cross-body and community sources",
+    "includes": "Sources that span several bodies, most of them run by third parties."
+  },
+  "count": 8,
+  "sources": [
+    {
+      "id": "relaton",
+      "name": "Relaton",
+      "custodian": "Ribose (open source project)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://www.relaton.org/",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "An open bibliographic model for standards that covers 27 bodies, with citation data for many of them kept in GitHub repositories. Its ISO repository is rebuilt from ISO Open Data.",
+      "body": "cross",
+      "about": [
+        "ISO 690"
+      ],
+      "updates": "Automated crawls",
+      "cadence": "monthly-or-faster",
+      "covers": "A citation model for 27 bodies, with data repositories for many",
+      "formats": "YAML, XML, BibTeX",
+      "licence": "None stated on the data repositories; the code is BSD-2-Clause",
+      "terms": "free",
+      "status": null,
+      "note": "Bodies covered include ISO, IEC, ITU, IETF, W3C, IEEE, NIST, 3GPP, OGC, ETSI and CEN/CENELEC."
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "custodian": "Wikimedia Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SPARQL",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Items for standards, standards bodies and the identifiers they define, linked to the rest of Wikidata and queryable in SPARQL.",
+      "body": "cross",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Community-maintained items for many standards",
+      "formats": "SPARQL, JSON, RDF, full dumps",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "Coverage is uneven and maintained by volunteers. Useful as a shared identifier across bodies."
+    },
+    {
+      "id": "public-resource",
+      "name": "Public.Resource.Org public safety codes",
+      "custodian": "Public.Resource.Org",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "text",
+      "url": "https://law.resource.org/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A non-profit's bulk collection of codes and standards that governments have made into law, including US public safety codes and Indian standards.",
+      "body": "cross",
+      "about": [],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "Standards incorporated into law in the United States, India and elsewhere",
+      "formats": "PDF, HTML, SVG",
+      "licence": "Rights disputed by some standards bodies",
+      "terms": "free",
+      "status": null,
+      "note": "One of the two groups that brought the case in which the EU's Court of Justice ruled in 2024 that harmonised standards must be freely accessible."
+    },
+    {
+      "id": "debian-iso-codes",
+      "name": "iso-codes",
+      "custodian": "Debian iso-codes team",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://salsa.debian.org/iso-codes-team/iso-codes",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Community-maintained JSON lists of language, territory, currency and script codes with translations of their names. Version 4.20.1 was current when checked.",
+      "body": "cross",
+      "about": [
+        "ISO 639",
+        "ISO 3166",
+        "ISO 4217",
+        "ISO 15924"
+      ],
+      "updates": "Several times a year",
+      "cadence": "irregular",
+      "covers": "ISO 639, ISO 3166, ISO 4217 and ISO 15924 codes",
+      "formats": "JSON, gettext",
+      "licence": "LGPL 2.1 or later",
+      "terms": "open",
+      "status": null,
+      "note": "Not an official source. A common free substitute for the paid ISO 3166 download."
+    },
+    {
+      "id": "yang-models",
+      "name": "YANG models",
+      "custodian": "YangModels (community repository)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://github.com/YangModels/yang",
+      "access": [
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "One repository of YANG network models from the IETF, IEEE, ETSI, MEF and Broadband Forum, alongside vendors' own.",
+      "body": "cross",
+      "about": [
+        "RFC 7950"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Standard and vendor YANG modules",
+      "formats": "YANG",
+      "licence": "Varies by source directory",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "schemastore",
+      "name": "JSON Schema Store",
+      "custodian": "SchemaStore (open source project)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.schemastore.org/",
+      "access": [
+        "API",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "An open catalogue of JSON schemas for common configuration and data formats, used by editors for validation and completion.",
+      "body": "cross",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Schemas for JSON, YAML and TOML files",
+      "formats": "JSON Schema, catalogue JSON",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Community-run, not a standards body. Included because tools treat it as the working registry of schemas."
+    },
+    {
+      "id": "iaf-certsearch",
+      "name": "IAF CertSearch",
+      "custodian": "International Accreditation Forum",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://www.iafcertsearch.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-29",
+      "description": "The global database of accredited management system certifications. Single certificates can be checked on the site. Bulk verification and an API are offered as services.",
+      "body": "cross",
+      "about": [
+        "ISO/IEC 17021-1"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 2.5 million certifications",
+      "formats": "Web search, API",
+      "licence": "IAF CertSearch terms",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Certification bodies upload the records. The ISO Survey is now compiled from this database."
+    },
+    {
+      "id": "common-criteria",
+      "name": "Common Criteria certified products",
+      "custodian": "Common Criteria Recognition Arrangement",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://www.commoncriteriaportal.org/products/index.cfm",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Products certified under the Common Criteria for IT security evaluation, with vendor, scheme, category and dates. Certificates stay listed for five years.",
+      "body": "cross",
+      "about": [
+        "ISO/IEC 15408"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Products certified in the past five years",
+      "formats": "CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "name": "standards.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "domain": {
+    "id": "catalogues",
+    "title": "Catalogues & metadata",
+    "question": "What standards exist"
+  },
+  "count": 9,
+  "sources": [
+    {
+      "id": "iso-open-data-deliverables",
+      "name": "ISO Open Data: deliverables metadata",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://www.iso.org/open-data.html#iso_deliverables_metadata",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "One row for every ISO deliverable that is published or in development: reference, title, type, stage, edition, committee, ICS codes and what it replaces. No standard text.",
+      "body": "iso",
+      "about": [],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Every ISO deliverable, published or in development",
+      "formats": "Parquet, JSON Lines, CSV",
+      "licence": "ODC-By 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "First published on 5 March 2025. ISO's catalogue counts more than 26,000 deliverables."
+    },
+    {
+      "id": "iec-webstore",
+      "name": "IEC Webstore catalogue",
+      "custodian": "IEC",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://webstore.iec.ch/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Search every IEC publication by reference, title or committee. It is a shop front: the catalogue cannot be downloaded and the publications are sold.",
+      "body": "iec",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "All IEC publications",
+      "formats": "Web search",
+      "licence": "IEC copyright",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "This search found no open dataset of IEC publication metadata from IEC itself. Relaton lists IEC among the bodies it can describe."
+    },
+    {
+      "id": "ietf-rfc-index",
+      "name": "RFC Index",
+      "custodian": "RFC Editor",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://www.rfc-editor.org/rfc-index.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The full list of RFCs with status, authors, dates and streams, and the links between RFCs that update or obsolete one another.",
+      "body": "ietf",
+      "about": [
+        "RFC series"
+      ],
+      "updates": "As each RFC is published",
+      "cadence": "monthly-or-faster",
+      "covers": "Every RFC",
+      "formats": "XML with XSD, TXT, HTML",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "RSS and Atom feeds announce new RFCs."
+    },
+    {
+      "id": "ietf-bibxml",
+      "name": "IETF bibliographic database",
+      "custodian": "IETF",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://bib.ietf.org/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "Relaton",
+        "BibXML"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "About 250,000 citation records for RFCs, Internet-Drafts and documents from W3C, 3GPP, IEEE, IANA and NIST, searchable by identifier or by JSON query.",
+      "body": "ietf",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "RFCs, Internet-Drafts and five other bodies' documents",
+      "formats": "JSON API, BibXML",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "w3c-browser-specs",
+      "name": "browser-specs",
+      "custodian": "W3C",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://github.com/w3c/browser-specs",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A curated, machine-readable list of the specifications that web browsers implement, drawn from W3C, WHATWG, IETF, Ecma TC39, Khronos, AOMedia and ISO.",
+      "body": "w3c",
+      "about": [],
+      "updates": "On each change",
+      "cadence": "monthly-or-faster",
+      "covers": "Web platform specifications",
+      "formats": "JSON, npm package",
+      "licence": "See repository licence",
+      "terms": "free",
+      "status": null,
+      "note": "Published to npm as web-specs."
+    },
+    {
+      "id": "cen-cenelec-search",
+      "name": "CEN and CENELEC standards search",
+      "custodian": "CEN and CENELEC",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://standards.cencenelec.eu/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Search the whole collection of published European Standards and those under development, by number or by title in English, French or German.",
+      "body": "europe",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Published and draft European Standards",
+      "formats": "Web search",
+      "licence": "CEN and CENELEC copyright",
+      "terms": "free",
+      "status": null,
+      "note": "The texts are sold by national members. This search found no export of the catalogue."
+    },
+    {
+      "id": "nist-tech-pubs-metadata",
+      "name": "NIST Technical Series Publications metadata",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://pages.nist.gov/NIST-Tech-Pubs/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Metadata for NIST's technical series, including FIPS and Special Publications, released as XML on GitHub. Every publication has a DOI.",
+      "body": "national",
+      "about": [],
+      "updates": "Per release",
+      "cadence": "irregular",
+      "covers": "NIST technical series publications",
+      "formats": "XML",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "NIST says the metadata will move from Crossref XML to MARC21 XML and MODS."
+    },
+    {
+      "id": "relaton",
+      "name": "Relaton",
+      "custodian": "Ribose (open source project)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://www.relaton.org/",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "An open bibliographic model for standards that covers 27 bodies, with citation data for many of them kept in GitHub repositories. Its ISO repository is rebuilt from ISO Open Data.",
+      "body": "cross",
+      "about": [
+        "ISO 690"
+      ],
+      "updates": "Automated crawls",
+      "cadence": "monthly-or-faster",
+      "covers": "A citation model for 27 bodies, with data repositories for many",
+      "formats": "YAML, XML, BibTeX",
+      "licence": "None stated on the data repositories; the code is BSD-2-Clause",
+      "terms": "free",
+      "status": null,
+      "note": "Bodies covered include ISO, IEC, ITU, IETF, W3C, IEEE, NIST, 3GPP, OGC, ETSI and CEN/CENELEC."
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "custodian": "Wikimedia Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SPARQL",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Items for standards, standards bodies and the identifiers they define, linked to the rest of Wikidata and queryable in SPARQL.",
+      "body": "cross",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Community-maintained items for many standards",
+      "formats": "SPARQL, JSON, RDF, full dumps",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "Coverage is uneven and maintained by volunteers. Useful as a shared identifier across bodies."
+    }
+  ]
+}

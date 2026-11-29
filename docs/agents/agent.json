@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "name": "standards.nexus",
+  "description": "A Nexus for Intelligent Standards. A read-only register of open data sources about standards, starting with the International edition (91 sources from ISO, IEC, ITU, the IETF, W3C and the bodies around them).",
+  "url": "https://standards.nexus/",
+  "version": "1.0.0",
+  "provider": {
+    "name": "standards.nexus",
+    "url": "https://standards.nexus/",
+    "companion_of": "https://dsociety.io/"
+  },
+  "documentation_url": "https://standards.nexus/agents/",
+  "identity": {
+    "type": "KERI",
+    "aid": "<being-autonomic-identifier>",
+    "note": "Placeholder until an autonomic identifier is provisioned for standards.nexus."
+  },
+  "capabilities": {
+    "read_only": true,
+    "authentication": "none",
+    "streaming": false,
+    "formats": [
+      "application/json",
+      "text/plain"
+    ]
+  },
+  "interfaces": [
+    {
+      "id": "api-index",
+      "type": "http-json",
+      "method": "GET",
+      "url": "https://standards.nexus/api/index.json",
+      "description": "Entry point listing editions and every endpoint."
+    },
+    {
+      "id": "llms-txt",
+      "type": "text",
+      "method": "GET",
+      "url": "https://standards.nexus/llms.txt",
+      "description": "Plain-language guide for language models."
+    }
+  ],
+  "skills": [
+    {
+      "id": "list-sources",
+      "name": "List sources",
+      "description": "Every source in an edition.",
+      "endpoint": "https://standards.nexus/api/international/sources.json",
+      "examples": [
+        "What open data exists about international standards?"
+      ]
+    },
+    {
+      "id": "by-body",
+      "name": "Sources by body",
+      "description": "Sources for one group of bodies. iso includes the maintenance agencies ISO appoints; cross covers third-party sources that span several bodies.",
+      "endpoint": "https://standards.nexus/api/international/bodies/{body}.json",
+      "parameters": {
+        "body": [
+          "iso",
+          "iec",
+          "igo",
+          "ietf",
+          "w3c",
+          "consortia",
+          "europe",
+          "national",
+          "cross"
+        ]
+      },
+      "examples": [
+        "What does the IETF publish as data about its standards process?"
+      ]
+    },
+    {
+      "id": "by-domain",
+      "name": "Sources by domain",
+      "description": "Sources for one of the six domains.",
+      "endpoint": "https://standards.nexus/api/international/domains/{domain}.json",
+      "parameters": {
+        "domain": [
+          "catalogues",
+          "pipeline",
+          "text",
+          "codes",
+          "models",
+          "use"
+        ]
+      },
+      "examples": [
+        "Which standards can be read free of charge, and from whom?"
+      ]
+    },
+    {
+      "id": "by-standard",
+      "name": "Sources by standard",
+      "description": "An index from a standard's designation to the ids of the sources that carry or implement it.",
+      "endpoint": "https://standards.nexus/api/international/standards.json",
+      "examples": [
+        "Where can I get ISO 4217 currency codes as data?"
+      ]
+    },
+    {
+      "id": "apis-only",
+      "name": "Machine APIs",
+      "description": "Only sources that expose an API, with interface standards and key requirements.",
+      "endpoint": "https://standards.nexus/api/international/apis.json",
+      "examples": [
+        "Which standards data can I query by API?"
+      ]
+    }
+  ],
+  "usage_policy": {
+    "cite": "Cite the custodian and link to the source url, not standards.nexus, when presenting data.",
+    "freshness": "Each record carries a checked date and a status. Treat checked = null as unconfirmed, and status = stale or ended as a lapsed source.",
+    "licences": "Licences are set per source by each publisher. The licence field is a reading of the publisher's page; check the source before reuse. Only terms = open signals that reuse is allowed.",
+    "standards_text": "Most standards texts are copyright even where they are free to read. Link to them; do not reproduce them.",
+    "scope": "standards.nexus is independent and not affiliated with any publisher listed. It points to data; it holds none."
+  },
+  "updated": "2026-11-29"
+}

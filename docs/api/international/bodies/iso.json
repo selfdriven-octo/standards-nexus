@@ -1,0 +1,429 @@
+{
+  "name": "standards.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "body": {
+    "id": "iso",
+    "name": "ISO",
+    "includes": "ISO and the maintenance agencies and registration authorities it appoints."
+  },
+  "count": 15,
+  "sources": [
+    {
+      "id": "iso-open-data-deliverables",
+      "name": "ISO Open Data: deliverables metadata",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://www.iso.org/open-data.html#iso_deliverables_metadata",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "One row for every ISO deliverable that is published or in development: reference, title, type, stage, edition, committee, ICS codes and what it replaces. No standard text.",
+      "body": "iso",
+      "about": [],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Every ISO deliverable, published or in development",
+      "formats": "Parquet, JSON Lines, CSV",
+      "licence": "ODC-By 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "First published on 5 March 2025. ISO's catalogue counts more than 26,000 deliverables."
+    },
+    {
+      "id": "iso-open-data-committees",
+      "name": "ISO Open Data: technical committees",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "pipeline",
+      "url": "https://www.iso.org/open-data.html#iso_technical_committees",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Active and standby ISO committees and subcommittees with their scope and their parent and child committees. Disbanded committees are left out.",
+      "body": "iso",
+      "about": [],
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "ISO technical committees and subcommittees",
+      "formats": "Parquet, JSON Lines, CSV",
+      "licence": "ODC-By 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "Work in progress sits in the deliverables dataset, which carries each project's current stage."
+    },
+    {
+      "id": "iso-iec-pas",
+      "name": "ISO/IEC Publicly Available Standards",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "text",
+      "url": "https://standards.iso.org/ittf/PubliclyAvailableStandards/index.html",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The ISO/IEC JTC 1 standards that ISO lets anyone download without charge. A few hundred, mostly information technology.",
+      "body": "iso",
+      "about": [],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "Selected ISO/IEC JTC 1 standards",
+      "formats": "PDF, ZIP",
+      "licence": "ISO copyright",
+      "terms": "free",
+      "status": null,
+      "note": "ISO and IEC have been reviewing since 2021 which JTC 1 standards are made freely available."
+    },
+    {
+      "id": "iso-open-data-ics",
+      "name": "ISO Open Data: International Classification for Standards",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iso.org/open-data.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The ICS hierarchy of fields, groups and subgroups that ISO and many other bodies use to classify standards by subject.",
+      "body": "iso",
+      "about": [
+        "ICS"
+      ],
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "All ICS fields, groups and subgroups",
+      "formats": "Parquet, JSON Lines, CSV",
+      "licence": "Attribution required; see the dataset entry",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iso-obp",
+      "name": "ISO Online Browsing Platform",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iso.org/obp/ui/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Look up ISO 3166 country and subdivision codes, and search terms and definitions across ISO standards, free on screen.",
+      "body": "iso",
+      "about": [
+        "ISO 3166"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "ISO 3166 parts 1 to 3; terms and definitions",
+      "formats": "Web application",
+      "licence": "ISO copyright; the downloadable codes are a paid subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The Country Codes Collection in XML, CSV and XLS was listed at CHF 300 a year. ISO says the codes themselves may be used free of charge."
+    },
+    {
+      "id": "iso-4217-six",
+      "name": "ISO 4217 currency code lists",
+      "custodian": "SIX Financial Information (ISO 4217 maintenance agency)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.six-group.com/en/products-services/financial-information/data-standards.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The official lists of current and historical currency and fund codes, free from the maintenance agency.",
+      "body": "iso",
+      "about": [
+        "ISO 4217"
+      ],
+      "updates": "When a currency changes",
+      "cadence": "irregular",
+      "covers": "Current, fund and historical codes",
+      "formats": "XML, XLS",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The list of fund codes is a Word document only."
+    },
+    {
+      "id": "iso-639-2-loc",
+      "name": "ISO 639-2 language codes",
+      "custodian": "Library of Congress (language coding agency, ISO 639 Set 2)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.loc.gov/standards/iso639-2/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The three-letter language codes, kept by the Library of Congress as the coding agency for Set 2 of ISO 639.",
+      "body": "iso",
+      "about": [
+        "ISO 639"
+      ],
+      "updates": "When codes change",
+      "cadence": "irregular",
+      "covers": "Three-letter codes for languages and language groups",
+      "formats": "HTML, text",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iso-639-3-sil",
+      "name": "ISO 639-3 code tables",
+      "custodian": "SIL International",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://iso639-3.sil.org/code_tables/download_tables",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The full set of codes for individual languages, with a name index, macrolanguage mappings and retired codes, as tab-delimited files.",
+      "body": "iso",
+      "about": [
+        "ISO 639"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Individual languages, macrolanguages and retired codes",
+      "formats": "Tab-delimited UTF-8, ZIP",
+      "licence": "Free with attribution; no changes and no onward redistribution of the set",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iso-10383-mic",
+      "name": "ISO 10383 Market Identifier Codes",
+      "custodian": "ISO 10383 Registration Authority (SWIFT)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iso20022.org/market-identifier-codes",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Codes for exchanges, trading platforms and other markets, published on the second Monday of each month.",
+      "body": "iso",
+      "about": [
+        "ISO 10383"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "All market identifier codes",
+      "formats": "XLSX, CSV, XML with XSD, PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iso-20022-external-code-sets",
+      "name": "ISO 20022 external code sets",
+      "custodian": "ISO 20022 Registration Authority (SWIFT)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iso20022.org/catalogue-messages/additional-content-messages/external-code-sets",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Code lists kept outside the ISO 20022 message schemas, so that values can be added without a new message version.",
+      "body": "iso",
+      "about": [
+        "ISO 20022"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "covers": "All external code sets",
+      "formats": "XLSX, XSD, JSON",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Published at the end of February, May, August and November."
+    },
+    {
+      "id": "iso-maintenance-agencies",
+      "name": "ISO maintenance agencies and registration authorities",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iso.org/maintenance_agencies.html",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "ISO's directory of the outside bodies that keep its codes and registers up to date, standard by standard, with contacts and websites.",
+      "body": "iso",
+      "about": [],
+      "updates": "As appointments change",
+      "cadence": "irregular",
+      "covers": "Every ISO standard with a maintenance agency or registration authority",
+      "formats": "Web page",
+      "licence": "ISO copyright",
+      "terms": "free",
+      "status": null,
+      "note": "The place to start when a code list is not on iso.org. Most are published by the agency named here."
+    },
+    {
+      "id": "iso-tc211-schemas",
+      "name": "ISO/TC 211 schemas and ontologies",
+      "custodian": "ISO/TC 211",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://schemas.isotc211.org/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "XML and JSON schemas, code list definitions, UML models and ontologies for the ISO 19100 geographic information standards, at stable addresses.",
+      "body": "iso",
+      "about": [
+        "ISO 19115",
+        "ISO 19100 series"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Implementation resources for the ISO 19100 series",
+      "formats": "XSD, JSON Schema, OWL, UML",
+      "licence": "CC BY 4.0 for the ontologies; none stated for the schemas",
+      "terms": "free",
+      "status": null,
+      "note": "The schema site was rebuilt in June 2026 with a catalogue of resources for each standard."
+    },
+    {
+      "id": "iso-20022-messages",
+      "name": "ISO 20022 message definitions",
+      "custodian": "ISO 20022 Registration Authority (SWIFT)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The catalogue of financial messages with an XSD schema for each, message definition reports and usage guides, and an archive of earlier versions.",
+      "body": "iso",
+      "about": [
+        "ISO 20022"
+      ],
+      "updates": "As messages are approved",
+      "cadence": "irregular",
+      "covers": "All ISO 20022 message sets",
+      "formats": "XSD, PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iso-maintenance-portal",
+      "name": "ISO Standards Maintenance Portal",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://standards.iso.org/iso/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "ISO's host for the electronic parts of its standards, such as the schemas, code components and data files a standard refers to.",
+      "body": "iso",
+      "about": [],
+      "updates": "Per standard",
+      "cadence": "irregular",
+      "covers": "Electronic inserts for individual standards",
+      "formats": "XSD, XML and other files",
+      "licence": "ISO copyright",
+      "terms": "free",
+      "status": null,
+      "note": "Robots rules stopped this address being read, so the entry is unconfirmed."
+    },
+    {
+      "id": "iso-survey",
+      "name": "ISO Survey of certifications",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://www.iso.org/the-iso-survey.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "A yearly count of valid certificates to ISO management system standards by country, standard and sector. Published since 1993.",
+      "body": "iso",
+      "about": [
+        "ISO 9001",
+        "ISO 14001",
+        "ISO/IEC 27001"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Certificates to ISO management system standards worldwide",
+      "formats": "Dataset behind a login",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "From 2025 it is compiled from IAF CertSearch, and the dataset is downloaded there after logging in."
+    }
+  ]
+}

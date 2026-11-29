@@ -1,0 +1,365 @@
+{
+  "name": "standards.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "description": "Sources that expose a machine API.",
+  "count": 12,
+  "sources": [
+    {
+      "id": "ietf-bibxml",
+      "name": "IETF bibliographic database",
+      "custodian": "IETF",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://bib.ietf.org/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "Relaton",
+        "BibXML"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "About 250,000 citation records for RFCs, Internet-Drafts and documents from W3C, 3GPP, IEEE, IANA and NIST, searchable by identifier or by JSON query.",
+      "body": "ietf",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "RFCs, Internet-Drafts and five other bodies' documents",
+      "formats": "JSON API, BibXML",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "custodian": "Wikimedia Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "catalogues",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SPARQL",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Items for standards, standards bodies and the identifiers they define, linked to the rest of Wikidata and queryable in SPARQL.",
+      "body": "cross",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Community-maintained items for many standards",
+      "formats": "SPARQL, JSON, RDF, full dumps",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "Coverage is uneven and maintained by volunteers. Useful as a shared identifier across bodies."
+    },
+    {
+      "id": "ietf-datatracker",
+      "name": "IETF Datatracker API",
+      "custodian": "IETF",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "pipeline",
+      "url": "https://datatracker.ietf.org/api/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A read-only API over the IETF's working database: Internet-Drafts, RFCs, working groups, ballots, reviews, meetings and people.",
+      "body": "ietf",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "IETF documents, groups and meetings",
+      "formats": "JSON, XML",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Internet-Drafts can also be mirrored by rsync."
+    },
+    {
+      "id": "w3c-api",
+      "name": "W3C API",
+      "custodian": "W3C",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "pipeline",
+      "url": "https://api.w3.org/doc",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "HAL"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Specifications and their versions, working groups, charters, participants and affiliations as JSON. Open to anyone since July 2023, with no key.",
+      "body": "w3c",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "W3C specifications and groups",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "who-icd-api",
+      "name": "WHO ICD API",
+      "custodian": "WHO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://icd.who.int/icdapi",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "Programmatic access to the International Classification of Diseases, with documentation, sample code and a version that can be run locally.",
+      "body": "igo",
+      "about": [
+        "ICD-11"
+      ],
+      "updates": "Annual release",
+      "cadence": "annual",
+      "covers": "ICD-11",
+      "formats": "JSON",
+      "licence": "WHO ICD-11 licence",
+      "terms": "free",
+      "status": null,
+      "note": "Free registration gives the keys the API needs."
+    },
+    {
+      "id": "epsg",
+      "name": "EPSG Geodetic Parameter Dataset",
+      "custodian": "IOGP",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://epsg.org/home.html",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "Definitions of coordinate reference systems and the transformations between them, maintained by IOGP's geodesy subcommittee.",
+      "body": "consortia",
+      "about": [
+        "ISO 19111"
+      ],
+      "updates": "Several times a year",
+      "cadence": "irregular",
+      "covers": "Coordinate reference systems and transformations, global to local",
+      "formats": "REST API, database downloads",
+      "licence": "EPSG terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is needed to use the web pages."
+    },
+    {
+      "id": "gleif-lei",
+      "name": "GLEIF LEI data",
+      "custodian": "GLEIF",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.gleif.org/en/lei-data/gleif-golden-copy/download-the-golden-copy",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every Legal Entity Identifier with its reference data and parent relationships, as bulk files produced three times a day and a search API.",
+      "body": "consortia",
+      "about": [
+        "ISO 17442"
+      ],
+      "updates": "Three times a day",
+      "cadence": "monthly-or-faster",
+      "covers": "All LEIs, relationship records and reporting exceptions",
+      "formats": "LEI-CDF files, RDF, API",
+      "licence": "CC0 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "The API also maps LEIs to BIC and ISIN codes."
+    },
+    {
+      "id": "eu-vocabularies",
+      "name": "EU Vocabularies",
+      "custodian": "Publications Office of the European Union",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://op.europa.eu/en/web/eu-vocabularies",
+      "access": [
+        "Download",
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "SPARQL"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The EU's reference data: authority tables and code lists, EuroVoc, the Core Vocabularies, DCAT-AP and ELI, with a SPARQL endpoint.",
+      "body": "europe",
+      "about": [],
+      "updates": "Regular releases",
+      "cadence": "irregular",
+      "covers": "Controlled vocabularies, schemas and ontologies",
+      "formats": "RDF, XML, SPARQL",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "bipm-si-reference-point",
+      "name": "SI Reference Point",
+      "custodian": "BIPM",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://si-digital-framework.org/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The digital reference for the International System of Units: a permanent identifier for every SI unit, prefix and defining constant, and a parser for compound units.",
+      "body": "igo",
+      "about": [
+        "SI"
+      ],
+      "updates": "As decisions are made",
+      "cadence": "irregular",
+      "covers": "SI units, prefixes, constants and the decisions that define them",
+      "formats": "API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "buildingsmart-bsdd",
+      "name": "buildingSMART Data Dictionary",
+      "custodian": "buildingSMART International",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A free service of linked data dictionaries for the built environment: classes, properties and classification systems from many publishers, including IFC 4.3.",
+      "body": "consortia",
+      "about": [
+        "ISO 23386",
+        "ISO 12006-3"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Public dictionaries from independent publishers",
+      "formats": "API",
+      "licence": "Set by each dictionary's publisher",
+      "terms": "free",
+      "status": null,
+      "note": "Private dictionaries are a paid feature."
+    },
+    {
+      "id": "schemastore",
+      "name": "JSON Schema Store",
+      "custodian": "SchemaStore (open source project)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.schemastore.org/",
+      "access": [
+        "API",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "An open catalogue of JSON schemas for common configuration and data formats, used by editors for validation and completion.",
+      "body": "cross",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Schemas for JSON, YAML and TOML files",
+      "formats": "JSON Schema, catalogue JSON",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Community-run, not a standards body. Included because tools treat it as the working registry of schemas."
+    },
+    {
+      "id": "iaf-certsearch",
+      "name": "IAF CertSearch",
+      "custodian": "International Accreditation Forum",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://www.iafcertsearch.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-29",
+      "description": "The global database of accredited management system certifications. Single certificates can be checked on the site. Bulk verification and an API are offered as services.",
+      "body": "cross",
+      "about": [
+        "ISO/IEC 17021-1"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 2.5 million certifications",
+      "formats": "Web search, API",
+      "licence": "IAF CertSearch terms",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Certification bodies upload the records. The ISO Survey is now compiled from this database."
+    }
+  ]
+}

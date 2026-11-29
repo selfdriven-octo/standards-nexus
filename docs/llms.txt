@@ -1,0 +1,40 @@
+# standards.nexus
+
+> A Nexus for Intelligent Standards. An independent, read-only register of open data sources about standards. First edition: International, 91 sources, compiled 2026-11-29.
+
+Use the JSON endpoints below rather than scraping the HTML. Cite each source's custodian and url. Only records with "terms": "open" allow reuse; "free" means free to read with rights reserved, and "restricted" means view-only or paid. Records with "checked": null are unconfirmed. Licences vary per source. Do not reproduce the text of a standard.
+
+## Machine interface
+
+- [API index](https://standards.nexus/api/index.json): every edition and endpoint
+- [Agent card](https://standards.nexus/.well-known/agent.json): capabilities, skills and usage policy
+- [All International sources](https://standards.nexus/api/international/sources.json)
+- [International sources with an API](https://standards.nexus/api/international/apis.json)
+- [Sources by standard](https://standards.nexus/api/international/standards.json): from a designation such as ISO 3166 to the sources that carry it
+
+## By body
+
+- [ISO](https://standards.nexus/api/international/bodies/iso.json): ISO and the maintenance agencies and registration authorities it appoints.
+- [IEC](https://standards.nexus/api/international/bodies/iec.json): IEC and its conformity assessment systems.
+- [ITU, UN and other intergovernmental bodies](https://standards.nexus/api/international/bodies/igo.json): ITU, UNECE, WHO, the FAO/WHO Codex Alimentarius, BIPM and the WTO.
+- [IETF, RFC Editor and IANA](https://standards.nexus/api/international/bodies/ietf.json): The IETF, the RFC Editor and IANA.
+- [W3C and the web platform](https://standards.nexus/api/international/bodies/w3c.json): W3C, WHATWG, Schema.org and the shared web platform projects.
+- [Consortia and industry bodies](https://standards.nexus/api/international/bodies/consortia.json): Ecma, OASIS, OGC, IEEE, 3GPP, Unicode, HL7, buildingSMART, GS1, GLEIF and others.
+- [European bodies](https://standards.nexus/api/international/bodies/europe.json): ETSI, CEN, CENELEC and the European Commission.
+- [National bodies with cross-border reach](https://standards.nexus/api/international/bodies/national.json): In this edition, NIST and ANSI. Other national bodies wait for their own editions.
+- [Cross-body and community sources](https://standards.nexus/api/international/bodies/cross.json): Sources that span several bodies, most of them run by third parties.
+
+## By domain
+
+- [Catalogues & metadata](https://standards.nexus/api/international/domains/catalogues.json): A catalogue says what exists: the reference, the title, the status and what replaced what. ISO opened its catalogue as data in 2025. The IETF and W3C have published theirs for years. IEC, CEN and CENELEC still offer search only.
+- [Committees & pipeline](https://standards.nexus/api/international/domains/pipeline.json): Committees, work items, drafts and ballots. The IETF and W3C run their whole process in public, with an API over it. The formal bodies publish the committee structure and the work programme, and keep the drafts for members.
+- [Free text & access](https://standards.nexus/api/international/domains/text.json): Reading a standard is free at the IETF, W3C, ITU, ETSI and most consortia, and paid at ISO, IEC and CEN. Free to read rarely means free to reuse: few of these texts carry an open licence.
+- [Codes & registries](https://standards.nexus/api/international/domains/codes.json): Country, currency and language codes, protocol numbers, units and identifiers. Most are kept by an agency outside the body that wrote the standard, and that agency's site is usually where the data is.
+- [Schemas & models](https://standards.nexus/api/international/domains/models.json): Schemas, vocabularies, data dictionaries and control catalogues: the parts of a standard that software reads directly. Open licences are far more common here than among the texts.
+- [Conformance & law](https://standards.nexus/api/international/domains/use.json): Evidence that a standard is used: certificates issued, products validated, tests passed, and the regulations and trade notifications that cite it. Little of it is openly licensed.
+
+## For people
+
+- [Home: all editions](https://standards.nexus/)
+- [International edition](https://standards.nexus/international/)
+- [Agent interface guide](https://standards.nexus/agents/)

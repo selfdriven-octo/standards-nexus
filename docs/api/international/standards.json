@@ -1,0 +1,338 @@
+{
+  "name": "standards.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "description": "Standards named in the about field of one or more sources, with the ids of those sources.",
+  "count": 52,
+  "standards": [
+    {
+      "standard": "ECMA-262",
+      "sources": [
+        "tc39-proposals"
+      ]
+    },
+    {
+      "standard": "FIPS",
+      "sources": [
+        "nist-csrc-publications"
+      ]
+    },
+    {
+      "standard": "FIPS 140-3",
+      "sources": [
+        "nist-cmvp"
+      ]
+    },
+    {
+      "standard": "GS1 GPC",
+      "sources": [
+        "gs1-gpc"
+      ]
+    },
+    {
+      "standard": "HL7 FHIR",
+      "sources": [
+        "hl7-fhir"
+      ]
+    },
+    {
+      "standard": "ICD-11",
+      "sources": [
+        "who-icd-api"
+      ]
+    },
+    {
+      "standard": "ICS",
+      "sources": [
+        "iso-open-data-ics"
+      ]
+    },
+    {
+      "standard": "IEC 60050",
+      "sources": [
+        "electropedia"
+      ]
+    },
+    {
+      "standard": "IEC 60079",
+      "sources": [
+        "iecex-certificates"
+      ]
+    },
+    {
+      "standard": "IEC 61360",
+      "sources": [
+        "iec-cdd"
+      ]
+    },
+    {
+      "standard": "IEC 62474",
+      "sources": [
+        "iec-62474"
+      ]
+    },
+    {
+      "standard": "IEC 62656-1",
+      "sources": [
+        "iec-cdd"
+      ]
+    },
+    {
+      "standard": "IEEE 802",
+      "sources": [
+        "ieee-get",
+        "ieee-ra"
+      ]
+    },
+    {
+      "standard": "ISO 10383",
+      "sources": [
+        "iso-10383-mic"
+      ]
+    },
+    {
+      "standard": "ISO 12006-3",
+      "sources": [
+        "buildingsmart-bsdd"
+      ]
+    },
+    {
+      "standard": "ISO 14001",
+      "sources": [
+        "iso-survey"
+      ]
+    },
+    {
+      "standard": "ISO 15924",
+      "sources": [
+        "iana-language-subtags",
+        "unicode-cldr",
+        "debian-iso-codes"
+      ]
+    },
+    {
+      "standard": "ISO 16739-1",
+      "sources": [
+        "buildingsmart-ifc"
+      ]
+    },
+    {
+      "standard": "ISO 17442",
+      "sources": [
+        "gleif-lei"
+      ]
+    },
+    {
+      "standard": "ISO 19100 series",
+      "sources": [
+        "iso-tc211-schemas"
+      ]
+    },
+    {
+      "standard": "ISO 19111",
+      "sources": [
+        "epsg"
+      ]
+    },
+    {
+      "standard": "ISO 19115",
+      "sources": [
+        "iso-tc211-schemas"
+      ]
+    },
+    {
+      "standard": "ISO 20022",
+      "sources": [
+        "iso-20022-external-code-sets",
+        "iso-20022-messages"
+      ]
+    },
+    {
+      "standard": "ISO 23386",
+      "sources": [
+        "buildingsmart-bsdd"
+      ]
+    },
+    {
+      "standard": "ISO 3166",
+      "sources": [
+        "iso-obp",
+        "unlocode",
+        "un-m49",
+        "iana-language-subtags",
+        "unicode-cldr",
+        "debian-iso-codes"
+      ]
+    },
+    {
+      "standard": "ISO 4217",
+      "sources": [
+        "iso-4217-six",
+        "unicode-cldr",
+        "debian-iso-codes"
+      ]
+    },
+    {
+      "standard": "ISO 639",
+      "sources": [
+        "iso-639-2-loc",
+        "iso-639-3-sil",
+        "iana-language-subtags",
+        "unicode-cldr",
+        "debian-iso-codes"
+      ]
+    },
+    {
+      "standard": "ISO 690",
+      "sources": [
+        "relaton"
+      ]
+    },
+    {
+      "standard": "ISO 9001",
+      "sources": [
+        "iso-survey"
+      ]
+    },
+    {
+      "standard": "ISO/IEC 10646",
+      "sources": [
+        "unicode-ucd"
+      ]
+    },
+    {
+      "standard": "ISO/IEC 15408",
+      "sources": [
+        "common-criteria"
+      ]
+    },
+    {
+      "standard": "ISO/IEC 17021-1",
+      "sources": [
+        "iaf-certsearch"
+      ]
+    },
+    {
+      "standard": "ISO/IEC 19790",
+      "sources": [
+        "nist-cmvp"
+      ]
+    },
+    {
+      "standard": "ISO/IEC 27001",
+      "sources": [
+        "iso-survey"
+      ]
+    },
+    {
+      "standard": "ISO/IEC 5962",
+      "sources": [
+        "spdx-license-list"
+      ]
+    },
+    {
+      "standard": "ITU-T X.660",
+      "sources": [
+        "itu-t-formal-languages"
+      ]
+    },
+    {
+      "standard": "ITU-T X.680",
+      "sources": [
+        "itu-t-formal-languages"
+      ]
+    },
+    {
+      "standard": "NIST AI RMF 1.0",
+      "sources": [
+        "nist-oscal-content"
+      ]
+    },
+    {
+      "standard": "NIST CSF 2.0",
+      "sources": [
+        "nist-oscal-content"
+      ]
+    },
+    {
+      "standard": "NIST SP 800",
+      "sources": [
+        "nist-csrc-publications"
+      ]
+    },
+    {
+      "standard": "NIST SP 800-53",
+      "sources": [
+        "nist-oscal-content"
+      ]
+    },
+    {
+      "standard": "RFC 5646",
+      "sources": [
+        "iana-language-subtags"
+      ]
+    },
+    {
+      "standard": "RFC 7950",
+      "sources": [
+        "yang-models"
+      ]
+    },
+    {
+      "standard": "RFC series",
+      "sources": [
+        "ietf-rfc-index",
+        "ietf-rfc-repository"
+      ]
+    },
+    {
+      "standard": "SI",
+      "sources": [
+        "bipm-si-reference-point"
+      ]
+    },
+    {
+      "standard": "UCUM",
+      "sources": [
+        "ucum"
+      ]
+    },
+    {
+      "standard": "UN M49",
+      "sources": [
+        "un-m49"
+      ]
+    },
+    {
+      "standard": "UN/CEFACT Buy-Ship-Pay",
+      "sources": [
+        "uncefact-vocabulary"
+      ]
+    },
+    {
+      "standard": "UNECE Recommendation 16",
+      "sources": [
+        "unlocode"
+      ]
+    },
+    {
+      "standard": "UNECE Recommendation 20",
+      "sources": [
+        "unece-code-lists"
+      ]
+    },
+    {
+      "standard": "UNECE Recommendation 21",
+      "sources": [
+        "unece-code-lists"
+      ]
+    },
+    {
+      "standard": "UTS #35",
+      "sources": [
+        "unicode-cldr"
+      ]
+    }
+  ]
+}

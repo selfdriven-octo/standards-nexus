@@ -1,0 +1,770 @@
+{
+  "name": "standards.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "domain": {
+    "id": "codes",
+    "title": "Codes & registries",
+    "question": "The values a standard defines"
+  },
+  "count": 26,
+  "sources": [
+    {
+      "id": "iso-open-data-ics",
+      "name": "ISO Open Data: International Classification for Standards",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iso.org/open-data.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The ICS hierarchy of fields, groups and subgroups that ISO and many other bodies use to classify standards by subject.",
+      "body": "iso",
+      "about": [
+        "ICS"
+      ],
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "All ICS fields, groups and subgroups",
+      "formats": "Parquet, JSON Lines, CSV",
+      "licence": "Attribution required; see the dataset entry",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iso-obp",
+      "name": "ISO Online Browsing Platform",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iso.org/obp/ui/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Look up ISO 3166 country and subdivision codes, and search terms and definitions across ISO standards, free on screen.",
+      "body": "iso",
+      "about": [
+        "ISO 3166"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "ISO 3166 parts 1 to 3; terms and definitions",
+      "formats": "Web application",
+      "licence": "ISO copyright; the downloadable codes are a paid subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The Country Codes Collection in XML, CSV and XLS was listed at CHF 300 a year. ISO says the codes themselves may be used free of charge."
+    },
+    {
+      "id": "iso-4217-six",
+      "name": "ISO 4217 currency code lists",
+      "custodian": "SIX Financial Information (ISO 4217 maintenance agency)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.six-group.com/en/products-services/financial-information/data-standards.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The official lists of current and historical currency and fund codes, free from the maintenance agency.",
+      "body": "iso",
+      "about": [
+        "ISO 4217"
+      ],
+      "updates": "When a currency changes",
+      "cadence": "irregular",
+      "covers": "Current, fund and historical codes",
+      "formats": "XML, XLS",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The list of fund codes is a Word document only."
+    },
+    {
+      "id": "iso-639-2-loc",
+      "name": "ISO 639-2 language codes",
+      "custodian": "Library of Congress (language coding agency, ISO 639 Set 2)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.loc.gov/standards/iso639-2/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The three-letter language codes, kept by the Library of Congress as the coding agency for Set 2 of ISO 639.",
+      "body": "iso",
+      "about": [
+        "ISO 639"
+      ],
+      "updates": "When codes change",
+      "cadence": "irregular",
+      "covers": "Three-letter codes for languages and language groups",
+      "formats": "HTML, text",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iso-639-3-sil",
+      "name": "ISO 639-3 code tables",
+      "custodian": "SIL International",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://iso639-3.sil.org/code_tables/download_tables",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The full set of codes for individual languages, with a name index, macrolanguage mappings and retired codes, as tab-delimited files.",
+      "body": "iso",
+      "about": [
+        "ISO 639"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Individual languages, macrolanguages and retired codes",
+      "formats": "Tab-delimited UTF-8, ZIP",
+      "licence": "Free with attribution; no changes and no onward redistribution of the set",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iso-10383-mic",
+      "name": "ISO 10383 Market Identifier Codes",
+      "custodian": "ISO 10383 Registration Authority (SWIFT)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iso20022.org/market-identifier-codes",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Codes for exchanges, trading platforms and other markets, published on the second Monday of each month.",
+      "body": "iso",
+      "about": [
+        "ISO 10383"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "All market identifier codes",
+      "formats": "XLSX, CSV, XML with XSD, PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iso-20022-external-code-sets",
+      "name": "ISO 20022 external code sets",
+      "custodian": "ISO 20022 Registration Authority (SWIFT)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iso20022.org/catalogue-messages/additional-content-messages/external-code-sets",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Code lists kept outside the ISO 20022 message schemas, so that values can be added without a new message version.",
+      "body": "iso",
+      "about": [
+        "ISO 20022"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "covers": "All external code sets",
+      "formats": "XLSX, XSD, JSON",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Published at the end of February, May, August and November."
+    },
+    {
+      "id": "iso-maintenance-agencies",
+      "name": "ISO maintenance agencies and registration authorities",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iso.org/maintenance_agencies.html",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "ISO's directory of the outside bodies that keep its codes and registers up to date, standard by standard, with contacts and websites.",
+      "body": "iso",
+      "about": [],
+      "updates": "As appointments change",
+      "cadence": "irregular",
+      "covers": "Every ISO standard with a maintenance agency or registration authority",
+      "formats": "Web page",
+      "licence": "ISO copyright",
+      "terms": "free",
+      "status": null,
+      "note": "The place to start when a code list is not on iso.org. Most are published by the agency named here."
+    },
+    {
+      "id": "electropedia",
+      "name": "Electropedia",
+      "custodian": "IEC",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.electropedia.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The International Electrotechnical Vocabulary online: more than 22,000 terms with definitions in English and French and equivalents in other languages.",
+      "body": "iec",
+      "about": [
+        "IEC 60050"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "All IEV subject areas",
+      "formats": "Web application",
+      "licence": "IEC copyright",
+      "terms": "free",
+      "status": null,
+      "note": "Free to consult. This search did not confirm a public bulk download."
+    },
+    {
+      "id": "unlocode",
+      "name": "UN/LOCODE",
+      "custodian": "UNECE",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://unece.org/trade/uncefact/unlocode",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Codes for more than 103,000 trade and transport locations in 249 countries and territories, built on ISO 3166 country codes.",
+      "body": "igo",
+      "about": [
+        "UNECE Recommendation 16",
+        "ISO 3166"
+      ],
+      "updates": "Twice a year",
+      "cadence": "twice-yearly",
+      "covers": "Ports, airports, terminals and other trade locations",
+      "formats": "Downloadable code lists",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "unece-code-lists",
+      "name": "UNECE trade code list recommendations",
+      "custodian": "UNECE",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://unece.org/trade/uncefact/cl-recommendations",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Free code lists for trade documents, among them units of measure (Recommendation 20), package types (21) and modes of transport (19).",
+      "body": "igo",
+      "about": [
+        "UNECE Recommendation 20",
+        "UNECE Recommendation 21"
+      ],
+      "updates": "Periodic revisions",
+      "cadence": "irregular",
+      "covers": "Thirteen code list recommendations",
+      "formats": "Files per recommendation",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "un-m49",
+      "name": "UN M49 standard country or area codes",
+      "custodian": "UN Statistics Division",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Numeric country and area codes with their regions and groupings, in a table that also carries each country's ISO alpha-2 and alpha-3 codes.",
+      "body": "igo",
+      "about": [
+        "UN M49",
+        "ISO 3166"
+      ],
+      "updates": "When countries or groupings change",
+      "cadence": "irregular",
+      "covers": "Countries, areas and geographic regions",
+      "formats": "Web table",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A free route to ISO 3166-1 alpha codes, alongside the UN's own."
+    },
+    {
+      "id": "who-icd-api",
+      "name": "WHO ICD API",
+      "custodian": "WHO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://icd.who.int/icdapi",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "Programmatic access to the International Classification of Diseases, with documentation, sample code and a version that can be run locally.",
+      "body": "igo",
+      "about": [
+        "ICD-11"
+      ],
+      "updates": "Annual release",
+      "cadence": "annual",
+      "covers": "ICD-11",
+      "formats": "JSON",
+      "licence": "WHO ICD-11 licence",
+      "terms": "free",
+      "status": null,
+      "note": "Free registration gives the keys the API needs."
+    },
+    {
+      "id": "iana-protocol-registries",
+      "name": "IANA protocol registries",
+      "custodian": "IANA",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iana.org/protocols",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "rsync"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The authoritative lists of codes and numbers that Internet protocols depend on, from port numbers and media types to algorithm identifiers.",
+      "body": "ietf",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Every IETF protocol parameter registry",
+      "formats": "HTML, XML, CSV, TXT",
+      "licence": "CC0 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "IANA and the IETF Trust dedicated the registries to the public domain in November 2021."
+    },
+    {
+      "id": "iana-language-subtags",
+      "name": "IANA Language Subtag Registry",
+      "custodian": "IANA",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iana.org/assignments/language-subtags-tags-extensions/language-subtags-tags-extensions.xhtml",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The registry behind language tags such as en-AU: every valid language, script, region and variant subtag, drawing on ISO 639, ISO 15924 and ISO 3166.",
+      "body": "ietf",
+      "about": [
+        "RFC 5646",
+        "ISO 639",
+        "ISO 15924",
+        "ISO 3166"
+      ],
+      "updates": "When subtags are registered",
+      "cadence": "irregular",
+      "covers": "All registered language subtags",
+      "formats": "Text file",
+      "licence": "CC0 1.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iana-tz",
+      "name": "IANA Time Zone Database",
+      "custodian": "IANA",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.iana.org/time-zones",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The rules for local time around the world and through history, used by most operating systems. Release 2026f came out on 27 October 2026.",
+      "body": "ietf",
+      "about": [],
+      "updates": "Several times a year",
+      "cadence": "irregular",
+      "covers": "Time zones and daylight-saving rules worldwide",
+      "formats": "Source text files",
+      "licence": "Public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "unicode-ucd",
+      "name": "Unicode Character Database",
+      "custodian": "Unicode Consortium",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.unicode.org/ucd/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The properties of every encoded character, from names and categories to scripts and casing, as plain data files. Kept in step with ISO/IEC 10646.",
+      "body": "consortia",
+      "about": [
+        "ISO/IEC 10646"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Every Unicode character",
+      "formats": "Text files, XML",
+      "licence": "Unicode License v3",
+      "terms": "open",
+      "status": null,
+      "note": "The page redirected and would not open to the reader used, so the details rest on other Unicode pages."
+    },
+    {
+      "id": "unicode-cldr",
+      "name": "Unicode CLDR",
+      "custodian": "Unicode Consortium",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://cldr.unicode.org/index/downloads",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Locale data for software: names of languages, territories and currencies, date and number formats and more. CLDR 49 is dated 22 October 2026.",
+      "body": "consortia",
+      "about": [
+        "UTS #35",
+        "ISO 3166",
+        "ISO 4217",
+        "ISO 639",
+        "ISO 15924"
+      ],
+      "updates": "About twice a year",
+      "cadence": "twice-yearly",
+      "covers": "Locale data for hundreds of locales",
+      "formats": "LDML XML, JSON",
+      "licence": "Unicode License v3",
+      "terms": "open",
+      "status": null,
+      "note": "Carries ISO 3166, ISO 4217, ISO 639 and ISO 15924 codes with translated names."
+    },
+    {
+      "id": "ieee-ra",
+      "name": "IEEE Registration Authority public listings",
+      "custodian": "IEEE Standards Association",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://standards.ieee.org/products-programs/regauth/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Assignments of MAC address blocks (MA-L, MA-M, MA-S), company IDs, EtherTypes and manufacturer IDs to organisations.",
+      "body": "consortia",
+      "about": [
+        "IEEE 802"
+      ],
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Eight public registries",
+      "formats": "CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "spdx-license-list",
+      "name": "SPDX License List",
+      "custodian": "SPDX (Linux Foundation)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://spdx.org/licenses/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Short identifiers, names and texts for the licences used in open software, data and hardware. Version 3.29.0 is dated 16 September 2026.",
+      "body": "consortia",
+      "about": [
+        "ISO/IEC 5962"
+      ],
+      "updates": "Several times a year",
+      "cadence": "quarterly",
+      "covers": "Licences and exceptions",
+      "formats": "JSON, JSON-LD, RDF, HTML, text",
+      "licence": "See repository licence",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "epsg",
+      "name": "EPSG Geodetic Parameter Dataset",
+      "custodian": "IOGP",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://epsg.org/home.html",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "Definitions of coordinate reference systems and the transformations between them, maintained by IOGP's geodesy subcommittee.",
+      "body": "consortia",
+      "about": [
+        "ISO 19111"
+      ],
+      "updates": "Several times a year",
+      "cadence": "irregular",
+      "covers": "Coordinate reference systems and transformations, global to local",
+      "formats": "REST API, database downloads",
+      "licence": "EPSG terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is needed to use the web pages."
+    },
+    {
+      "id": "gs1-gpc",
+      "name": "GS1 Global Product Classification browser",
+      "custodian": "GS1",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://gpc-browser.gs1.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Browse and search the GPC hierarchy that sorts products into segments, families, classes and bricks, by language and publication.",
+      "body": "consortia",
+      "about": [
+        "GS1 GPC"
+      ],
+      "updates": "Per publication",
+      "cadence": "irregular",
+      "covers": "All GPC segments",
+      "formats": "Web application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so its download options were not confirmed."
+    },
+    {
+      "id": "ucum",
+      "name": "Unified Code for Units of Measure",
+      "custodian": "Regenstrief Institute",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://ucum.org/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A code system for units of measure in science, engineering and business, with its specification and source XML on GitHub.",
+      "body": "consortia",
+      "about": [
+        "UCUM"
+      ],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "Units of measure and prefixes",
+      "formats": "XML, HTML",
+      "licence": "UCUM licence",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "gleif-lei",
+      "name": "GLEIF LEI data",
+      "custodian": "GLEIF",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://www.gleif.org/en/lei-data/gleif-golden-copy/download-the-golden-copy",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every Legal Entity Identifier with its reference data and parent relationships, as bulk files produced three times a day and a search API.",
+      "body": "consortia",
+      "about": [
+        "ISO 17442"
+      ],
+      "updates": "Three times a day",
+      "cadence": "monthly-or-faster",
+      "covers": "All LEIs, relationship records and reporting exceptions",
+      "formats": "LEI-CDF files, RDF, API",
+      "licence": "CC0 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "The API also maps LEIs to BIC and ISIN codes."
+    },
+    {
+      "id": "eu-vocabularies",
+      "name": "EU Vocabularies",
+      "custodian": "Publications Office of the European Union",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://op.europa.eu/en/web/eu-vocabularies",
+      "access": [
+        "Download",
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "SPARQL"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The EU's reference data: authority tables and code lists, EuroVoc, the Core Vocabularies, DCAT-AP and ELI, with a SPARQL endpoint.",
+      "body": "europe",
+      "about": [],
+      "updates": "Regular releases",
+      "cadence": "irregular",
+      "covers": "Controlled vocabularies, schemas and ontologies",
+      "formats": "RDF, XML, SPARQL",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "debian-iso-codes",
+      "name": "iso-codes",
+      "custodian": "Debian iso-codes team",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "codes",
+      "url": "https://salsa.debian.org/iso-codes-team/iso-codes",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Community-maintained JSON lists of language, territory, currency and script codes with translations of their names. Version 4.20.1 was current when checked.",
+      "body": "cross",
+      "about": [
+        "ISO 639",
+        "ISO 3166",
+        "ISO 4217",
+        "ISO 15924"
+      ],
+      "updates": "Several times a year",
+      "cadence": "irregular",
+      "covers": "ISO 639, ISO 3166, ISO 4217 and ISO 15924 codes",
+      "formats": "JSON, gettext",
+      "licence": "LGPL 2.1 or later",
+      "terms": "open",
+      "status": null,
+      "note": "Not an official source. A common free substitute for the paid ISO 3166 download."
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "name": "standards.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "domain": {
+    "id": "use",
+    "title": "Conformance & law",
+    "question": "Who conforms and where standards bind"
+  },
+  "count": 10,
+  "sources": [
+    {
+      "id": "iso-survey",
+      "name": "ISO Survey of certifications",
+      "custodian": "ISO",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://www.iso.org/the-iso-survey.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "A yearly count of valid certificates to ISO management system standards by country, standard and sector. Published since 1993.",
+      "body": "iso",
+      "about": [
+        "ISO 9001",
+        "ISO 14001",
+        "ISO/IEC 27001"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Certificates to ISO management system standards worldwide",
+      "formats": "Dataset behind a login",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "From 2025 it is compiled from IAF CertSearch, and the dataset is downloaded there after logging in."
+    },
+    {
+      "id": "iecex-certificates",
+      "name": "IECEx certificates online",
+      "custodian": "IECEx",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://www.iecex-certs.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The live register of certificates issued under the IEC's scheme for equipment used in explosive atmospheres.",
+      "body": "iec",
+      "about": [
+        "IEC 60079"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "IECEx certificates and reports",
+      "formats": "Web application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description was not confirmed against it."
+    },
+    {
+      "id": "wto-eping",
+      "name": "ePing SPS and TBT platform",
+      "custodian": "WTO, with ITC and UN DESA",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://www.epingalert.org/en",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-29",
+      "description": "Notifications of new product requirements that governments send to the WTO, many of them citing standards, with trade concerns and email alerts.",
+      "body": "igo",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Sanitary, phytosanitary and technical-barrier notifications from WTO members",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "wpt",
+      "name": "web-platform-tests dashboard",
+      "custodian": "web-platform-tests project",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://wpt.fyi/",
+      "access": [
+        "Search",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Results of the shared conformance tests for web specifications, run daily in Chrome, Edge, Firefox and Safari.",
+      "body": "w3c",
+      "about": [],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Test suites for many web platform specifications",
+      "formats": "Web dashboard; tests on GitHub",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "web-features",
+      "name": "web-features and Baseline",
+      "custodian": "W3C WebDX Community Group",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://github.com/web-platform-dx/web-features",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A shared catalogue of web platform features with a Baseline status for each, showing how widely browsers support it.",
+      "body": "w3c",
+      "about": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Web platform features",
+      "formats": "npm package, JSON",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ec-harmonised-references",
+      "name": "Harmonised standards references",
+      "custodian": "European Commission",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "For each piece of EU product legislation, the harmonised standards whose references are published in the Official Journal, grouped by policy area.",
+      "body": "europe",
+      "about": [],
+      "updates": "As references are published",
+      "cadence": "irregular",
+      "covers": "Harmonised standards by directive and regulation",
+      "formats": "Web pages and linked lists",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Also lists the Commission's decisions on formal objections to harmonised standards."
+    },
+    {
+      "id": "nist-sibr",
+      "name": "Standards Incorporated by Reference database",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://sibr.nist.gov/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Which standards US federal regulations incorporate: 20,562 records covering 8,719 standards when checked, each with the agency and the CFR citation.",
+      "body": "national",
+      "about": [],
+      "updates": "Weekly alerts for new records",
+      "cadence": "monthly-or-faster",
+      "covers": "Standards cited in the US Code of Federal Regulations",
+      "formats": "CSV export",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nist-cmvp",
+      "name": "CMVP validated modules",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Search the cryptographic modules validated against FIPS 140-1, 140-2 and 140-3, with certificate details and security policies.",
+      "body": "national",
+      "about": [
+        "FIPS 140-3",
+        "ISO/IEC 19790"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Validated cryptographic modules",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iaf-certsearch",
+      "name": "IAF CertSearch",
+      "custodian": "International Accreditation Forum",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://www.iafcertsearch.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-29",
+      "description": "The global database of accredited management system certifications. Single certificates can be checked on the site. Bulk verification and an API are offered as services.",
+      "body": "cross",
+      "about": [
+        "ISO/IEC 17021-1"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 2.5 million certifications",
+      "formats": "Web search, API",
+      "licence": "IAF CertSearch terms",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Certification bodies upload the records. The ISO Survey is now compiled from this database."
+    },
+    {
+      "id": "common-criteria",
+      "name": "Common Criteria certified products",
+      "custodian": "Common Criteria Recognition Arrangement",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "use",
+      "url": "https://www.commoncriteriaportal.org/products/index.cfm",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Products certified under the Common Criteria for IT security evaluation, with vendor, scheme, category and dates. Certificates stay listed for five years.",
+      "body": "cross",
+      "about": [
+        "ISO/IEC 15408"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Products certified in the past five years",
+      "formats": "CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

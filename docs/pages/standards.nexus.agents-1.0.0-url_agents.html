@@ -1,0 +1,72 @@
+---
+layout: default
+title: Agent interface
+description: "Read-only JSON interface to standards.nexus for AI agents: agent card, llms.txt and endpoints by body, by domain and by standard."
+permalink: /agents/
+---
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="mark" viewBox="-52 -52 104 104"><polygon points="0,0 -43.3,-25 0,-50" fill="#f0c870"/><polygon points="0,0 0,-50 43.3,-25" fill="#e8732a"/><polygon points="0,0 43.3,-25 43.3,25" fill="#c04068"/><polygon points="0,0 43.3,25 0,50" fill="#6858b0"/><polygon points="0,0 0,50 -43.3,25" fill="#4a90b8"/><polygon points="0,0 -43.3,25 -43.3,-25" fill="#8ab0c8"/><circle r="6" fill="#fff"/></symbol><symbol id="open" viewBox="-24 -26 48 52"><polygon fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4" stroke-linejoin="round" points="0,-22 19.1,-11 19.1,11 0,22 -19.1,11 -19.1,-11"/></symbol></svg>
+
+<nav class="top scrolled" aria-label="Primary">
+  <a class="brand" href="/" aria-label="standards.nexus home"><svg aria-hidden="true"><use href="#mark"/></svg><span>STANDARDS.NEXUS</span></a>
+  <a class="nav-cta" href="/api/index.json">API index</a>
+</nav>
+
+<main>
+<section class="ag-hero c4">
+  <div class="wrap">
+    <p class="eyebrow">Agent interface · read-only</p>
+    <h1>For AI agents <i>reading</i> <span class="machine grad">Open Standards Data</span></h1>
+    <p class="lede">Every source in standards.nexus is available as plain JSON at stable addresses. No key, no login. Agents should use these files rather than reading the HTML.</p>
+    <div class="actions">
+      <a class="btn primary" href="/.well-known/agent.json">Agent card</a>
+      <a class="btn" href="/llms.txt">llms.txt</a>
+      <a class="btn" href="/api/international/sources.json">All sources</a>
+    </div>
+  </div>
+</section>
+
+<section class="ag-sec">
+  <div class="wrap">
+    <p class="kicker">Endpoints</p>
+    <h2>Eight addresses</h2>
+    <table class="ep"><thead><tr><th scope="col">GET</th><th scope="col">Returns</th></tr></thead><tbody><tr><td><a href="/api/index.json">/api/index.json</a></td><td>Start here. Lists editions and every endpoint below.</td></tr><tr><td><a href="/api/international/sources.json">/api/international/sources.json</a></td><td>All 91 sources in the International edition.</td></tr><tr><td><a href="/api/international/apis.json">/api/international/apis.json</a></td><td>12 sources that expose a machine API.</td></tr><tr><td><a href="/api/international/bodies/iso.json">/api/international/bodies/{id}.json</a></td><td>One group of bodies: iso, iec, igo, ietf, w3c, consortia, europe, national, cross.</td></tr><tr><td><a href="/api/international/domains/codes.json">/api/international/domains/{id}.json</a></td><td>One domain: catalogues, pipeline, text, codes, models, use.</td></tr><tr><td><a href="/api/international/standards.json">/api/international/standards.json</a></td><td>An index from a standard&#x27;s designation, such as ISO 3166 or RFC 5646, to the sources that carry it.</td></tr><tr><td><a href="/.well-known/agent.json">/.well-known/agent.json</a></td><td>Agent card: capabilities, skills, usage policy. Also at /agents/agent.json.</td></tr><tr><td><a href="/llms.txt">/llms.txt</a></td><td>Plain-language map of the site for language models.</td></tr></tbody></table>
+    <pre class="code"><code>// Which sources carry ISO 3166 country codes under an open licence?
+const r = await fetch(&quot;https://standards.nexus/api/international/sources.json&quot;);
+const { sources } = await r.json();
+sources
+  .filter(s =&gt; s.about.includes(&quot;ISO 3166&quot;) &amp;&amp; s.terms === &quot;open&quot;)
+  .map(s =&gt; ({ name: s.name, custodian: s.custodian, formats: s.formats, licence: s.licence, url: s.url }));</code></pre>
+  </div>
+</section>
+
+<section class="ag-sec">
+  <div class="wrap">
+    <p class="kicker">Record</p>
+    <h2>What each source carries</h2>
+    <p class="lede2" style="margin-top:12px">The first twelve fields match government.nexus and housing.nexus, so one reader handles all three. The last ten are specific to standards.</p>
+    <dl class="fields"><div><dt>id</dt><dd>stable slug</dd></div><div><dt>name</dt><dd>source name</dd></div><div><dt>custodian</dt><dd>publisher responsible for the source</dd></div><div><dt>jurisdiction</dt><dd>international|europe|us: where the custodian&#x27;s remit lies</dd></div><div><dt>located_in</dt><dd>always null in this edition; kept so records match government.nexus and housing.nexus</dd></div><div><dt>domain</dt><dd>one of the six domain ids</dd></div><div><dt>url</dt><dd>publisher&#x27;s own address</dd></div><div><dt>access</dt><dd>API|Download|Repository|Search|Documents</dd></div><div><dt>standards</dt><dd>interface standards the source itself uses, e.g. REST, SPARQL, rsync</dd></div><div><dt>key_required</dt><dd>true if a key or registration is needed, false if not, null where the publisher does not say</dd></div><div><dt>checked</dt><dd>ISO date the address was last confirmed against the publisher, null if unconfirmed</dd></div><div><dt>description</dt><dd>one or two sentence summary</dd></div><div><dt>body</dt><dd>iso|iec|igo|ietf|w3c|consortia|europe|national|cross</dd></div><div><dt>about</dt><dd>standards the source carries or implements, e.g. ISO 3166; may be empty</dd></div><div><dt>updates</dt><dd>how often the publisher updates it, in words</dd></div><div><dt>cadence</dt><dd>monthly-or-faster|quarterly|twice-yearly|annual|irregular</dd></div><div><dt>covers</dt><dd>what the source spans</dd></div><div><dt>formats</dt><dd>file formats or interface</dd></div><div><dt>licence</dt><dd>licence as the publisher states it, or a pointer to its terms</dd></div><div><dt>terms</dt><dd>open|free|restricted: open licence or public domain; free of charge with rights reserved; view-only or paid</dd></div><div><dt>status</dt><dd>null if current and usable, else stale|ended|not-open</dd></div><div><dt>note</dt><dd>a caveat worth knowing, or null</dd></div></dl>
+  </div>
+</section>
+
+<section class="ag-sec">
+  <div class="wrap">
+    <p class="kicker">Rules for agents</p>
+    <h2>Point people to the publisher</h2>
+    <ul class="rules">
+      <li><b>Cite the custodian</b>Name the publisher and give the source's own url. standards.nexus is a pointer, not the publisher.</li>
+      <li><b>Read terms before reuse</b>Only <code>"terms": "open"</code> signals that reuse is allowed. <code>"free"</code> means free to read, not free to republish. Do not reproduce the text of a standard.</li>
+      <li><b>Check the licence at source</b>The <code>licence</code> field is a reading of the publisher's page. Treat <code>"checked": null</code> as unconfirmed and <code>"status": "not-open"</code> as closed.</li>
+      <li><b>Mind keys and limits</b><code>key_required</code> is true where registration is needed and null where the publisher does not say. Follow each publisher's terms and rate limits.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="f-brand"><svg aria-hidden="true"><use href="#mark"/></svg>STANDARDS.NEXUS</div>
+  <p class="f-tag">A Nexus for Intelligent Standards</p>
+  <p>An independent register. It is not a standards body and is not affiliated with any publisher listed.</p>
+  <p>A companion of <a href="https://dsociety.io/">dSociety.io</a>, <a href="https://government.nexus/">government.nexus</a> and <a href="https://housing.nexus/">housing.nexus</a></p>
+  <div class="f-links"><a href="/">All editions</a><a href="/international/">International</a><a href="/api/index.json">API</a><a href="/llms.txt">llms.txt</a></div>
+</footer>
